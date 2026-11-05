@@ -2,7 +2,9 @@
 
 Sou advogado de formação, estudante de Engenharia de Software na UNINTER e desenvolvedor em início de carreira. Gosto de trabalhar com back-end e de criar telas que façam sentido para quem vai usar.
 
-Hoje contribuo no desenvolvimento da GG Checkout e estudo programação todos os dias, principalmente aprendendo na prática.
+Hoje sou Head de Operações e Desenvolvedor Júnior na GG Checkout e estudo programação todos os dias, principalmente aprendendo na prática.
+
+**Currículo:** [baixar em PDF](curriculo/Gabriel-Feitoza-Curriculo.pdf)
 
 ---
 
@@ -71,3 +73,4 @@ Aplicativo desktop que criei para organizar minha semana e acompanhar os estudos
 
 - GitHub: [@GabrielhenriqueAF](https://github.com/GabrielhenriqueAF)
 - LinkedIn: [gabrielhfeitoza](https://www.linkedin.com/in/gabrielhfeitoza/)
+- Currículo: [PDF](curriculo/Gabriel-Feitoza-Curriculo.pdf)
