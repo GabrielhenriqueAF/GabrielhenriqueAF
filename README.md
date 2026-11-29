@@ -4,7 +4,7 @@ Junior back-end developer at **GG Checkout**, a checkout and payments platform w
 
 Law taught me to read rules closely, describe scenarios precisely and distrust edge cases. I bring that to the back-end, to tests and to code review.
 
-**LinkedIn:** [gabrielhfeitoza](https://www.linkedin.com/in/gabrielhfeitoza/) · **Resume:** [PDF](curriculo/Gabriel-Feitoza-Curriculo.pdf)
+**Portfolio:** [gabriel-feitoza.widget-mundo-cloudflare.workers.dev](https://gabriel-feitoza.widget-mundo-cloudflare.workers.dev) · **LinkedIn:** [gabrielhfeitoza](https://www.linkedin.com/in/gabrielhfeitoza/) · **Resume:** [PDF](curriculo/Gabriel-Feitoza-Curriculo.pdf)
 
 ---
 
