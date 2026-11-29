@@ -1,27 +1,41 @@
-# Oi, eu sou o Gabriel
+# Hi, I'm Gabriel
 
-Sou advogado de formação, estudante de Engenharia de Software na UNINTER e desenvolvedor em início de carreira. Gosto de trabalhar com back-end e de criar telas que façam sentido para quem vai usar.
+Junior back-end developer and Head of Operations at **GG Checkout**, a checkout and payments platform with more than 50,000 sellers. I work with Node.js, TypeScript and JavaScript. I'm also a **lawyer (OAB/RJ)** and a Software Engineering student at UNINTER.
 
-Hoje sou Head de Operações e Desenvolvedor Júnior na GG Checkout e estudo programação todos os dias, principalmente aprendendo na prática.
+Law taught me to read rules closely, describe scenarios precisely and distrust edge cases. I bring that to the back-end, to tests and to code review.
 
-**Currículo:** [baixar em PDF](curriculo/Gabriel-Feitoza-Curriculo.pdf)
-
----
-
-## No que estou trabalhando
-
-Nas últimas semanas tenho contribuído de forma constante em uma plataforma web em produção, com dezenas de pull requests incorporados e participação nas revisões de código do time.
-
-O código é privado, então não mostro detalhes por aqui. De forma geral, o trabalho envolve:
-
-- **Back-end:** deixar o sistema mais resistente a falhas, com tempos limite, novas tentativas e respostas de erro adequadas
-- **Front-end:** telas de painel e interfaces responsivas, com tema claro e escuro
-- **Integrações:** conexão com serviços externos, liberadas aos poucos com feature flags
-- **Qualidade:** testes automatizados, correção de bugs e revisão de código
+**LinkedIn:** [gabrielhfeitoza](https://www.linkedin.com/in/gabrielhfeitoza/) · **Resume:** [PDF](curriculo/Gabriel-Feitoza-Curriculo.pdf)
 
 ---
 
-## Ferramentas
+## What I work on
+
+On a web platform in production, with dozens of merged pull requests and a part in the team's code reviews. The code is private, so I can't show details here. In general, the work involves:
+
+- **Back-end:** making the system more resilient to failure, with timeouts, retries and proper error responses
+- **Front-end:** responsive dashboard screens, with light and dark themes
+- **Integrations:** connections with external services, released gradually behind feature flags
+- **Quality:** automated tests, bug fixes and code review
+
+---
+
+## Personal projects
+
+### [GLink](https://github.com/GabrielhenriqueAF/glink)
+
+A private app for two people who live in different places: time and weather on both sides, chat, letters, a map with location shared only with both people's consent, games and reminders. It runs as a PC widget (Electron), a site/PWA (React) and an Android app (Capacitor).
+
+`Electron` · `React` · `Capacitor` · `Node.js` · `SQLite`
+
+### [Daymint](https://github.com/GabrielhenriqueAF/Daymint)
+
+A desktop app to plan the week and record the real time of each activity. It charts only the hours actually completed, syncs with Google Calendar and keeps the data in a local SQLite database with a daily backup.
+
+`Electron` · `JavaScript` · `SQLite`
+
+---
+
+## Tools
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -36,41 +50,68 @@ O código é privado, então não mostro detalhes por aqui. De forma geral, o tr
 
 ---
 
-## Projeto pessoal
+## Certificates
 
-### [Daymint (Rotina Gabriel)](https://github.com/GabrielhenriqueAF/Daymint)
-
-Aplicativo desktop que criei para organizar minha semana e acompanhar os estudos.
-
-- Planeja os blocos da semana e registra o horário real em que cada atividade foi feita
-- Mostra gráficos usando apenas as horas concluídas
-- Sincroniza com um calendário separado no Google Agenda
-- Guarda os dados em um banco SQLite local, com backup diário
-
-`Electron` · `JavaScript` · `SQLite`
+- **EF SET English Certificate:** 96/100 (C2 Proficient)
+- **Claude Academy: Claude 101** (Anthropic)
+- **Generative AI Applied to Law, 2025 edition** (OAB SP, Trybe, Jusbrasil and ITS Rio)
 
 ---
 
-## Estudando agora
+## Studying now
 
-- Back-end com Node.js e TypeScript
+- Back-end with Node.js and TypeScript
 - Rust
-- Arquitetura de sistemas e testes automatizados
-- Engenharia de Software na UNINTER
+- Systems architecture and automated tests
+- Software Engineering at UNINTER
 
 ---
 
-## Como eu trabalho
+## How I work
+
+- I prefer small, well-explained changes, with one idea per pull request
+- I write tests together with the code
+- I review my teammates' code and answer the comments I get
+- My Law background helps a lot: I pay attention to the rules, describe scenarios well and distrust edge cases
+
+---
+
+## Contact
+
+- GitHub: [@GabrielhenriqueAF](https://github.com/GabrielhenriqueAF)
+- LinkedIn: [gabrielhfeitoza](https://www.linkedin.com/in/gabrielhfeitoza/)
+- Resume: [PDF](curriculo/Gabriel-Feitoza-Curriculo.pdf)
+
+---
+
+<details>
+<summary><strong>Versão em português</strong></summary>
+
+## Oi, eu sou o Gabriel
+
+Sou advogado de formação, estudante de Engenharia de Software na UNINTER e desenvolvedor em início de carreira. Gosto de trabalhar com back-end e de criar telas que façam sentido para quem vai usar.
+
+Hoje sou Head de Operações e Desenvolvedor Júnior na GG Checkout e estudo programação todos os dias, principalmente aprendendo na prática.
+
+### No que estou trabalhando
+
+Em uma plataforma web em produção, com dezenas de pull requests incorporados e participação nas revisões de código do time. O código é privado, então não mostro detalhes por aqui. De forma geral, o trabalho envolve:
+
+- **Back-end:** deixar o sistema mais resistente a falhas, com tempos limite, novas tentativas e respostas de erro adequadas
+- **Front-end:** telas de painel e interfaces responsivas, com tema claro e escuro
+- **Integrações:** conexão com serviços externos, liberadas aos poucos com feature flags
+- **Qualidade:** testes automatizados, correção de bugs e revisão de código
+
+### Projetos pessoais
+
+- **[GLink](https://github.com/GabrielhenriqueAF/glink):** app privado para duas pessoas que moram em lugares diferentes, com widget de PC, site/PWA e versão Android.
+- **[Daymint](https://github.com/GabrielhenriqueAF/Daymint):** app desktop para organizar a semana e acompanhar os estudos, com horário real de cada atividade, gráficos só com as horas concluídas, sincronização com o Google Agenda e backup diário em SQLite.
+
+### Como eu trabalho
 
 - Prefiro mudanças pequenas, bem explicadas e com uma ideia por pull request
 - Escrevo testes junto com o código
 - Reviso código dos colegas e respondo os comentários que recebo
 - A formação em Direito ajuda bastante: presto atenção nas regras, descrevo bem os cenários e desconfio dos casos de borda
 
----
-
-## Contato
-
-- GitHub: [@GabrielhenriqueAF](https://github.com/GabrielhenriqueAF)
-- LinkedIn: [gabrielhfeitoza](https://www.linkedin.com/in/gabrielhfeitoza/)
-- Currículo: [PDF](curriculo/Gabriel-Feitoza-Curriculo.pdf)
+</details>
