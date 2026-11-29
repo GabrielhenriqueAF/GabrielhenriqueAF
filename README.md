@@ -1,6 +1,6 @@
 # Hi, I'm Gabriel
 
-Junior back-end developer and Head of Operations at **GG Checkout**, a checkout and payments platform with more than 50,000 sellers. I work with Node.js, TypeScript and JavaScript. I'm also a **lawyer (OAB/RJ)** and a Software Engineering student at UNINTER.
+Junior back-end developer at **GG Checkout**, a checkout and payments platform with more than 50,000 sellers. I work with Node.js, TypeScript and JavaScript. I'm also a **lawyer (OAB/RJ)** and a Software Engineering student at UNINTER.
 
 Law taught me to read rules closely, describe scenarios precisely and distrust edge cases. I bring that to the back-end, to tests and to code review.
 
@@ -91,7 +91,7 @@ A desktop app to plan the week and record the real time of each activity. It cha
 
 Sou advogado de formação, estudante de Engenharia de Software na UNINTER e desenvolvedor em início de carreira. Gosto de trabalhar com back-end e de criar telas que façam sentido para quem vai usar.
 
-Hoje sou Head de Operações e Desenvolvedor Júnior na GG Checkout e estudo programação todos os dias, principalmente aprendendo na prática.
+Hoje sou Desenvolvedor Júnior na GG Checkout e estudo programação todos os dias, principalmente aprendendo na prática.
 
 ### No que estou trabalhando
 
