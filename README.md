@@ -1,17 +1,8 @@
 # Hi, I'm Gabriel
 
-Junior back-end developer at **GG Checkout**. I work with Node.js, TypeScript and JavaScript. I'm also a **lawyer (OAB/RJ)** and a Software Engineering student at UNINTER.
-
-Law taught me to read rules closely, describe scenarios precisely and distrust edge cases. I bring that to the back-end, to tests and to code review.
+Junior back-end developer at **GG Checkout**. I work with Node.js, TypeScript and JavaScript, and I'm studying Software Engineering at UNINTER. Outside work I build my own apps.
 
 **Portfolio:** [gabriel-feitoza.widget-mundo-cloudflare.workers.dev](https://gabriel-feitoza.widget-mundo-cloudflare.workers.dev) · **LinkedIn:** [gabrielhfeitoza](https://www.linkedin.com/in/gabrielhfeitoza/) · **Resume:** [PDF](curriculo/Gabriel-Feitoza-Curriculo.pdf)
-
----
-
-## Highlights
-
-- **From support to development in under a year:** support analyst (Dec 2025), support lead (May 2026), junior developer (Oct 2026).
-- **English C2** (EF SET, 96/100, reading and listening).
 
 ---
 
@@ -43,6 +34,13 @@ A workout app for people who have never trained. No sign-up, and it works offlin
 
 ---
 
+## Highlights
+
+- **From support to development in under a year:** support analyst (Dec 2025), support lead (May 2026), junior developer (Oct 2026).
+- **English C2** (EF SET, 96/100, reading and listening).
+
+---
+
 ## Tools
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -62,7 +60,6 @@ A workout app for people who have never trained. No sign-up, and it works offlin
 
 - **EF SET English Certificate:** 96/100 (C2 Proficient)
 - **Claude Academy: Claude 101** (Anthropic)
-- **Generative AI Applied to Law, 2025 edition** (OAB SP, Trybe, Jusbrasil and ITS Rio)
 
 ---
 
@@ -80,7 +77,13 @@ A workout app for people who have never trained. No sign-up, and it works offlin
 - I prefer small, well-explained changes, with one idea per pull request
 - I write tests together with the code
 - I review my teammates' code and answer the comments I get
-- My Law background helps a lot: I pay attention to the rules, describe scenarios well and distrust edge cases
+- Before writing code I list the rules and the edge cases
+
+---
+
+## Before code
+
+I have a Law degree and I'm a lawyer (OAB/RJ).
 
 ---
 
@@ -97,14 +100,9 @@ A workout app for people who have never trained. No sign-up, and it works offlin
 
 ## Oi, eu sou o Gabriel
 
-Sou advogado de formação, estudante de Engenharia de Software na UNINTER e desenvolvedor em início de carreira. Gosto de trabalhar com back-end e de criar telas que façam sentido para quem vai usar.
+Sou desenvolvedor back-end em início de carreira e estudante de Engenharia de Software na UNINTER. Gosto de trabalhar com back-end e de criar telas que façam sentido para quem vai usar.
 
 Hoje sou Desenvolvedor Júnior na GG Checkout e estudo programação todos os dias, principalmente aprendendo na prática.
-
-### Destaques
-
-- **Do suporte ao desenvolvimento em menos de um ano:** analista de suporte (dez/2025), líder de suporte (mai/2026) e desenvolvedor júnior (out/2026).
-- **Inglês C2** (EF SET, 96/100, leitura e compreensão oral).
 
 ### Projetos pessoais
 
@@ -113,11 +111,20 @@ Hoje sou Desenvolvedor Júnior na GG Checkout e estudo programação todos os di
 - **[Daymint](https://github.com/GabrielhenriqueAF/Daymint):** app desktop para organizar a semana e acompanhar os estudos, com horário real de cada atividade, gráficos só com as horas concluídas, sincronização com o Google Agenda e backup diário em SQLite.
 - **[Primeiro Treino](https://github.com/GabrielhenriqueAF/primeiro-treino):** app de treino para quem nunca treinou, sem cadastro e que funciona offline.
 
+### Destaques
+
+- **Do suporte ao desenvolvimento em menos de um ano:** analista de suporte (dez/2025), líder de suporte (mai/2026) e desenvolvedor júnior (out/2026).
+- **Inglês C2** (EF SET, 96/100, leitura e compreensão oral).
+
 ### Como eu trabalho
 
 - Prefiro mudanças pequenas, bem explicadas e com uma ideia por pull request
 - Escrevo testes junto com o código
 - Reviso código dos colegas e respondo os comentários que recebo
-- A formação em Direito ajuda bastante: presto atenção nas regras, descrevo bem os cenários e desconfio dos casos de borda
+- Antes de codar, listo as regras e os casos de borda
+
+### Antes do código
+
+Sou formado em Direito e advogado (OAB/RJ).
 
 </details>
