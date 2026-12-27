@@ -1,6 +1,6 @@
 # Hi, I'm Gabriel
 
-Junior back-end developer at **GG Checkout**, a checkout and payments platform with more than 50,000 sellers. I work with Node.js, TypeScript and JavaScript. I'm also a **lawyer (OAB/RJ)** and a Software Engineering student at UNINTER.
+Junior back-end developer at **GG Checkout**. I work with Node.js, TypeScript and JavaScript. I'm also a **lawyer (OAB/RJ)** and a Software Engineering student at UNINTER.
 
 Law taught me to read rules closely, describe scenarios precisely and distrust edge cases. I bring that to the back-end, to tests and to code review.
 
@@ -8,27 +8,10 @@ Law taught me to read rules closely, describe scenarios precisely and distrust e
 
 ---
 
-## In numbers
+## Highlights
 
-- **71 pull requests merged in my first six weeks as a developer** (41 fixes and 28 new features), across 4 repositories of a payments platform in production.
 - **From support to development in under a year:** support analyst (Dec 2025), support lead (May 2026), junior developer (Oct 2026).
 - **English C2** (EF SET, 96/100, reading and listening).
-
----
-
-## What I work on
-
-On a web platform in production, with a part in the team's code reviews. The code is private, so I can't show details here. In general, the work involves:
-
-- **Back-end:** making the system more resilient to failure, with timeouts, retries and proper error responses
-- **Front-end:** responsive dashboard screens, with light and dark themes
-- **Integrations:** connections with external services, released gradually behind feature flags
-- **Quality:** automated tests, bug fixes and code review
-
-Two examples of how I work:
-
-- **A bug that only happened in production.** A seller reported that a product description would not save. I found the cause (a React feature that was only turned on in the production build, outside the tests), fixed it and covered it with tests.
-- **Failures in the database connection.** Sellers saw an internal error. Now the system answers "try again" (503) and retries safe reads with a time limit, with tests.
 
 ---
 
@@ -118,20 +101,10 @@ Sou advogado de formação, estudante de Engenharia de Software na UNINTER e des
 
 Hoje sou Desenvolvedor Júnior na GG Checkout e estudo programação todos os dias, principalmente aprendendo na prática.
 
-### Em números
+### Destaques
 
-- **71 pull requests incorporados nas minhas primeiras seis semanas como desenvolvedor** (41 correções e 28 recursos novos), em 4 repositórios de uma plataforma de pagamentos em produção.
 - **Do suporte ao desenvolvimento em menos de um ano:** analista de suporte (dez/2025), líder de suporte (mai/2026) e desenvolvedor júnior (out/2026).
 - **Inglês C2** (EF SET, 96/100, leitura e compreensão oral).
-
-### No que estou trabalhando
-
-Em uma plataforma web em produção, com participação nas revisões de código do time. O código é privado, então não mostro detalhes por aqui. De forma geral, o trabalho envolve:
-
-- **Back-end:** deixar o sistema mais resistente a falhas, com tempos limite, novas tentativas e respostas de erro adequadas
-- **Front-end:** telas de painel e interfaces responsivas, com tema claro e escuro
-- **Integrações:** conexão com serviços externos, liberadas aos poucos com feature flags
-- **Qualidade:** testes automatizados, correção de bugs e revisão de código
 
 ### Projetos pessoais
 
